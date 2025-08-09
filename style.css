@@ -96,7 +96,7 @@ html {
 }
 h2, p, span {
     line-height: 150%;
-    font-family: 'FigTree';
+    font-family: 'FigTree', sans-serif;
 }
 
 h2, .tag, .author-box span {
