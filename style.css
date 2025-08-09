@@ -1,0 +1,126 @@
+/* Preparations */
+
+html, body {
+    height: 100%;
+}
+
+.attribution {
+    display:none;
+}
+
+/* ////// Layout ////// */
+body {
+    background-color: hsl(47, 88%, 63%);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+.card-grid {
+    margin: 24px auto;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 32px;
+    max-width: 1216px;
+}
+.card {
+    grid-column: 2 / 3;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 24px;
+    border-radius: 20px;
+    border: 1px hsl(0, 0%, 7%) solid;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+    box-shadow: 8px 8px 0px black;
+}
+
+@media (max-width: 768px){
+    .card-grid {
+        margin: 24px 24px;
+        display:grid;
+        grid-template-columns: 1fr;
+        grid-gap: 24px;
+    }
+    .card {
+        grid-column: 1/2;
+        gap: 24px;
+        width: 100%;
+    }
+}
+.card-illustration {
+    border-radius: 10px;
+    width: 100%;
+}
+
+.tag {
+    display: inline;
+    border-radius: 5px;
+    padding: 6px 15px;
+    background-color: hsl(47, 88%, 63%);
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+.card-content h2, .card-content p {
+    margin: 0 0;
+}
+/* Author Box */
+.author-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author-box img {
+    height: 32px;
+}
+
+/* ////// Typeface Management ////// */
+
+@font-face {
+    font-family: 'FigTree';
+    src: url('./assets/fonts/Figtree-VariableFont_wght.ttf') format('truetype-variations');
+    font-weight: 300 900;
+    font-display: swap;
+}
+html {
+    font-size: 16px;
+}
+h2, p, span {
+    line-height: 150%;
+    font-family: 'FigTree';
+}
+
+h2, .tag, .author-box span {
+    color: hsl(0, 0%, 7%);
+    font-weight: 800;
+}
+
+p, .date-span {
+    font-weight: 500;
+}
+
+p{
+    color: hsl(0, 0%, 42%);
+}
+
+.date-span {
+    font-size: 14px;
+}
+
+/* ////// States ////// */
+
+h2 {
+    cursor: pointer;
+}
+h2:hover{
+    color: hsl(47, 88%, 63%);
+}
